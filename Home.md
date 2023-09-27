@@ -1,1 +1,1 @@
-![](machinelearningproject)
+![](machinelearningproject.jpg)
